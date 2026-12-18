@@ -17,12 +17,15 @@ Cosa è emerso nelle call con Villaggio Le Dune. Le voci segnate "fuori dalla de
 6. "Pronta" deve vedersi subito: colore pieno, non un pallino.
 7. In alto: alloggi pronti su totale e percentuale. Basta il totale, non per tipologia.
 8. Volumi: in media 130 alloggi al giorno, al massimo 150.
+9. I file vecchi restano in archivio, da consultare. Il file di un giorno futuro si può caricare in anticipo.
+10. Situazione alle 12, alle 14 e alle 16: pronti, in pulizia, da pulire.
+
+## Dopo le call (mail del cliente)
+
+- Oltre alla referente usano l'app anche due capisquadra, ognuno con il suo tablet. Chi prende un alloggio lo segna, così nessuno lo pulisce due volte.
 
 ## Fuori dalla demo
 
-- Archivio dei file e delle giornate passate.
-- Caricamento del file in anticipo, per un giorno futuro.
-- Report alle 12, alle 14 e alle 16.
 - Reset automatico degli stati per categoria e giorno della settimana.
 - Notifiche agli ospiti (SMS, WhatsApp): scartate dal cliente per costi e privacy.
 - Schermo per gli ospiti.

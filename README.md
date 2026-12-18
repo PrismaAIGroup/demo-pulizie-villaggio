@@ -43,15 +43,39 @@ La priorità e il motivo devono essere chiari a colpo d'occhio. Le note della re
 - La reception può correggere uno stato sbagliato (per esempio la referente ha segnato il numero sbagliato).
 - In alto: quanti alloggi sono pronti su quanti, anche in percentuale.
 
-### 4. Login e messa online
+### 4. Più persone sulle pulizie
 
-- Login con due utenti di prova (reception e pulizie). Scrivi le credenziali di prova nelle note di consegna.
+Richiesta arrivata per mail dopo le call: oltre alla referente, usano l'app anche due capisquadra, ognuno con il suo tablet.
+
+- Chi mette un alloggio "in pulizia" lo prende in carico: tutti vedono chi ci sta lavorando.
+- Se due persone toccano lo stesso alloggio quasi nello stesso momento, vince la prima. L'altra vede un messaggio chiaro, e lo stato non si rompe.
+- La referente può togliere un alloggio a un caposquadra e riportarlo "da pulire".
+
+### 5. Archivio e caricamento in anticipo
+
+Nelle call la reception chiede di tenere i file vecchi e di caricare in anticipo quello del sabato.
+
+- Ogni file vale per la sua data (riga 1 del file). Un file con una data già caricata sostituisce quella giornata, dopo una conferma.
+- La reception sceglie qual è la giornata in corso. Le pulizie vedono solo quella.
+- Caricare il file di un giorno futuro non tocca la giornata in corso.
+- Le giornate passate si aprono in sola lettura, e il file originale si può scaricare.
+
+### 6. Registro e situazione alle 12, 14 e 16
+
+- Ogni cambio di stato resta scritto: chi, quando, da quale stato a quale. Si legge sulla scheda dell'alloggio. Le correzioni della reception si riconoscono.
+- Per ogni giornata: quanti alloggi erano pronti, in pulizia e da pulire alle 12, alle 14 e alle 16. Si deve poter guardare anche il giorno dopo, quindi si calcola dal registro e non da un contatore.
+- Tempo medio di pulizia per tipologia, da "in pulizia" a "pronta".
+
+### 7. Login e messa online
+
+- Utenti di prova: uno della reception, la referente e due capisquadra. Scrivi le credenziali di prova nelle note di consegna.
 - Ognuno vede e fa solo quello che gli serve.
 - L'app è online a un indirizzo `https://` che si apre da telefono.
+- Una pipeline (per esempio GitHub Actions) lancia i test a ogni push.
 
 ### Fuori da questa demo
 
-Non servono: archivio dei giorni passati, report orari, reset automatico per categoria, notifiche, registro delle modifiche, gestione degli utenti, agente vocale. Nel progetto vero c'erano. Se ti avanza tempo, meglio test e cura del dettaglio che funzioni in più.
+Non servono: reset automatico degli stati per categoria, notifiche agli ospiti, schermo per gli ospiti, gestione degli utenti dall'app, agente vocale. Nel progetto vero c'erano. Se ti avanza tempo, meglio test e cura del dettaglio che funzioni in più.
 
 ## I dati
 
@@ -80,9 +104,9 @@ Dal link personale che ti abbiamo mandato per mail:
 - **Repository GitHub**. Il README dice come avviarlo in locale, le scelte che hai fatto e cosa non hai fatto in tempo. Se è privato, scrivi nelle note come darci accesso.
 - **Sito online**, dove preferisci: una tua VPS, Render, Railway o simili. Deve restare online finché non ti rispondiamo.
 - **Video** di massimo 5 minuti in cui mostri l'app e spieghi le scelte, **oppure una call** con noi (di pomeriggio).
-- **Note**: credenziali dei due utenti di prova e quello che vuoi dirci.
+- **Note**: credenziali degli utenti di prova e quello che vuoi dirci.
 
-Tempo: 7 giorni dalla mail. Secondo noi bastano 15-20 ore se non molto meno per chi è abituato a questi workflow. È una nostra stima, non un obbligo: dicci nelle note quanto ci hai messo.
+La scadenza è nella mail. Con l'AI il codice si scrive in poche ore. Il resto del tempo serve per provarlo, metterlo online e spiegarlo. Dicci nelle note quanto ci hai messo.
 
 ## Come valutiamo
 
@@ -91,7 +115,7 @@ Cinque voci, ognuna da 1 a 5:
 | Voce | Cosa guardiamo |
 |---|---|
 | Funziona | Fa quello che chiede questo brief, con i due file di prova |
-| Codice | Ordinato, con test sulla logica (lettura del file, priorità, ordine) |
+| Codice | Ordinato, con test sulla logica (lettura del file, priorità, ordine, conflitti, situazione alle 12-14-16) e una pipeline che li lancia |
 | Sicurezza | Niente chiavi o password nel repository, ogni utente fa solo quello che può |
 | Online | Il sito si apre, anche da telefono, ed è stabile |
 | Spiegazione | README e video o call chiari, anche per chi non è tecnico |
